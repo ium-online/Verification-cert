@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Staff Training Register</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1 id="org">CHILD-SAFEGUARDING COURSE</h1>
+  <p>Student Training Register</p>
+</header>
+<main>
+  <form id="search">
+    <label for="cert">Enter the record number</label>
+    <div class="row">
+      <input id="cert" required autocomplete="off" placeholder="REC-2026-XXXXXXXX">
+      <button id="btn">Find record</button>
+    </div>
+  </form>
+  <p id="msg" role="status"></p>
+  <article id="result" hidden>
+    <div id="status"></div>
+    <div class="holder">
+      <img id="photo" alt="Photograph of student">
+      <div>
+        <h2 id="name"></h2>
+        <dl id="details"></dl>
+      </div>
+    </div>
+    <div class="actions">
+      <a id="view" target="_blank" rel="noopener">View certificate copy</a>
+      <button type="button" onclick="print()">Print result</button>
+    </div>
+    <iframe id="frame" title="Certificate preview" hidden></iframe>
+  </article>
+</main>
+<footer>Internal students training record. This is not verification by the training provider. Confirm certificates with the provider that issued them.</footer>
+<script src="script.js"></script>
+</body>
+</html>
